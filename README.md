@@ -44,11 +44,11 @@ All values are computed from one-year death probabilities $q_x$ with a technical
 
 **Reserves:** the endowment reserve grows almost linearly from 0 to 100,000 €. The term life reserve rises to a peak of about 1,016 € in year 12 and falls back to 0, because the level premium is higher than the annual risk early in the contract and lower later.
 
-![Reserves](images/reserves.png)
+![Reserves](reserves.png)
 
 **Interest-rate sensitivity**
 
-![Interest-rate sensitivity](images/interest_sensitivity.png)
+![Interest-rate sensitivity](interest_sensitivity.png)
 
 ## Key findings
 
@@ -60,7 +60,7 @@ All values are computed from one-year death probabilities $q_x$ with a technical
 
 ```
 ├── life_insurance_pricing.ipynb   # full analysis with explanations
-├── images/                        # charts used in this README
+├── *.png                          # charts used in this README
 ├── requirements.txt
 └── data/                          # not included, see "Data"
 ```
