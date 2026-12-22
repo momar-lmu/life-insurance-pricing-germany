@@ -21,7 +21,7 @@ All values are computed from one-year death probabilities $q_x$ with a technical
 
 | Step | What is computed |
 |---|---|
-| Survival probabilities | ${}_tp_x = \prod_{k=0}^{t-1}(1-q_{x+k})$ |
+| Survival probabilities | Probability of surviving $t$ years = product of the one-year survival probabilities $(1 - q)$ |
 | Products | Lifelong annuity $\ddot a_x$, term life insurance, pure endowment, endowment insurance, deferred pension |
 | Net premiums | Equivalence principle: present value of premiums = present value of benefits |
 | Reserves | Prospective reserve: PV(future benefits) − PV(future premiums), for every policy year |
